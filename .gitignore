@@ -1,0 +1,23 @@
+# Build output
+build/
+bin/
+target/
+*.class
+*.war
+
+# IDE files
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+.vscode/
+
+# Secrets - never commit
+src/main/java/db.properties
+db.properties
+.env
+
+# OS
+.DS_Store
+Thumbs.db

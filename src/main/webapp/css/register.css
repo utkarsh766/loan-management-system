@@ -1,0 +1,55 @@
+@charset "UTF-8";
+/* Background */
+body {
+    background: linear-gradient(to right, #43e97b, #38f9d7);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Container */
+.container {
+    margin-top: 0;
+}
+
+/* Card */
+.card {
+    border-radius: 15px;
+    border: none;
+}
+
+/* Shadow */
+.card.shadow {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2) !important;
+}
+
+/* Heading */
+h3 {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* Button */
+.btn-success {
+    background-color: #28a745;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #1e7e34;
+}
+
+/* Inputs focus effect */
+.form-control:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 5px rgba(40,167,69,0.5);
+}
+
+/* Links */
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
